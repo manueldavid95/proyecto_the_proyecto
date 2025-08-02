@@ -1,0 +1,356 @@
+/* variables */
+:root {
+    --color-1: #1D1919;
+    --color-2: #FFCE76;
+    --color-3: #0075F6;
+    --color-4: #0900C3;
+    --color-5: #0166E7;
+    --alto-header: 7rem;
+    --fuente-principal: "Caveat Brush", cursive;
+}
+
+/* estilos para la pagina */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--fuente-principal);
+    background-color: var(--color-1);
+}
+
+main {
+    padding-top: var(--alto-header);
+}
+
+.container {
+    max-width: 1200px;
+    padding: 0 16px;
+    margin: 0 auto;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100dvh - var(--alto-header));
+    scroll-margin-top: var(--alto-header);
+    color: white;
+    font-size: 5rem;
+}
+
+.contenedor-titulos {
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+.titulo {
+    font-size: 26px;
+    font-weight: bold;
+    text-align: center;
+    color: var(--color-2);
+}
+
+.linea {
+    margin: 0 auto;
+    width: 150px;
+    height: 5px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background-color: var(--color-3);
+}
+
+@media(min-width: 1100px) {
+    .container {
+        padding: 0;
+    }
+}
+
+/* estilos para el header */
+.header {
+    position: fixed;
+    z-index: 999;
+    width: 100%;
+    height: var(--alto-header);
+    background-color: var(--color-3);
+}
+
+.header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: -1;
+    transform: scale(0);
+    opacity: 0;
+    background-color: rgba(207, 207, 207, .20);
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: var(--alto-header);
+    background-color: inherit;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: normal;
+    color: var(--color-2);
+}
+
+.contenedor-iconos {
+    display: flex;
+    font-size: 2.8rem;
+    color: var(--color-2);
+    border: 1px solid var(--color-2);
+    cursor: pointer;
+}
+
+.cerrar-menu {
+    display: none;
+}
+
+/* estilos para el menu responsive */
+.nav-ul {
+    position: absolute;
+    transform: translateY(-100%);
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: var(--color-5);
+    transition: transform ease .5s;
+}
+
+.nav-ul li a {
+    font-size: 16px;
+    color: var(--color-2);
+}
+
+/* clases para utilizarcon javascript */
+.header.active::before {
+    transform: scale(1);
+    opacity: 1;
+}
+
+.nav.active .nav-ul {
+    transform: translateY(7rem);
+}
+
+.nav.active .cerrar-menu {
+    display: block;
+}
+
+.nav.active .abrir-menu {
+    display: none;
+}
+
+/* estilos para la seccion sobremi */
+.sobremi {
+    margin-top: 10px;
+    max-width: 750px;
+}
+
+.sobre-mi-informacion {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+}
+
+.sobremi-figure img {
+    height: 230px;
+}
+
+.sobre-mi-informacion p {
+    font-size: 14px;
+    color: var(--color-2);
+    line-height: 1.5;
+}
+
+.redes-sociales {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.redes-sociales a {
+    font-size: 30px;
+    color: var(--color-2);
+}
+
+/* estilos para la seccion de los proyectos */
+.proyectos {
+    padding-top: 10px;
+}
+
+.proyectos-flex {
+    display: grid;
+    gap: 20px;
+}
+
+.proyecto img {
+    width: 100%;
+}
+
+.proyecto-textos {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.proyecto-textos h3 {
+    font-size: 21.25px;
+    color: var(--color-2);
+}
+
+.proyecto-textos p {
+    font-size: 12px;
+    color: white;
+}
+
+.proyecto-textos a {
+    font-size: 12px;
+    color: var(--color-2);
+    text-decoration: underline;
+}
+
+/* estilos para la seccion de habilidades */
+.habilidades {
+    margin-top: 10px;
+}
+
+.habilidades-flex {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.habilidad {
+    font-size: 8.5rem;
+    color: var(--color-2);
+}
+
+/* MEDIAS PARA PANTALLAS DE TABLETAS */
+@media(min-width: 768px) {
+    .header::before {
+        display: none;
+    }
+
+    .nav-ul {
+        position: initial;
+        transform: initial;
+        top: initial;
+        left: initial;
+        width: initial;
+        padding: 0;
+        flex-direction: row;
+        gap: 50px;
+        background-color: initial;
+    }
+
+    .contenedor-iconos {
+        display: none;
+    }
+
+    .nav.active .nav-ul {
+        transform: initial;
+    }
+
+    /* estilos para la seccion sobremi */
+    .sobremi {
+        margin-top: 10px;
+        padding: 0;
+    }
+
+    .sobremi-figure img {
+        height: initial;
+    }
+
+    .sobre-mi-informacion p {
+        font-size: 16px;
+    }
+
+    .redes-sociales a {
+        font-size: 5rem;
+        color: var(--color-2);
+    }
+
+    /* estilos para la seccion de los proyectos */
+    .proyectos {
+        padding: 0;
+    }
+
+    .proyectos-flex {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    /* estilos para la seccion de habilidades */
+    .habilidades-flex {
+        flex-direction: row;
+    }
+}
+
+/* MEDIAS PARA PANTALLAS GRANDES */
+@media(min-width: 1024px) {
+
+    /* seccion sobre mi */
+    .titulo {
+        font-size: 48px;
+    }
+
+    .proyectos-flex {
+        margin-top: 30px;
+        width: 100%;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+        justify-content: space-between;
+    }
+
+    .proyecto {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .proyecto img {
+        width: 60%;
+        align-self: center;
+    }
+
+    .proyecto-textos h3 {
+        font-size: 24px;
+    }
+
+    .proyecto-textos p {
+        font-size: 16px;
+    }
+
+    .proyecto-textos a {
+        font-size: 16px;
+    }
+
+    /* estilos para la seccion de habilidades */
+    .habilidades-flex {
+        gap: 3rem;
+        margin-top: 8rem;
+    }
+
+    .habilidad {
+        font-size: 10rem;
+    }
+}

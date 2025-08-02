@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Para Practicar</title>
+    <!-- fuente de google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&display=swap" rel="stylesheet">
+    <!-- iconos -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <!-- reset de los estilos -->
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/estilos.css">
+</head>
+
+<body>
+    <!-- header -->
+    <header class="header">
+        <nav class="nav container">
+            <h2 class="logo">DeveloperName</h2>
+
+            <div class="contenedor-iconos">
+                <i class='bx bx-menu abrir-menu'></i>
+                <i class='bx bx-x cerrar-menu'></i>
+            </div>
+
+            <ul class="nav-ul">
+                <li>
+                    <a href="#sobremi" class="nav-link">Sobre Mi</a>
+                </li>
+                <li>
+                    <a href="#proyectos" class="nav-link">Proyectos</a>
+                </li>
+                <li>
+                    <a href="#habilidades" class="nav-link">Habilidades</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- main para el sitio web -->
+    <main>
+        <section id="sobremi" class="sobremi container">
+            <div class="contenedor-titulos">
+                <h2 class="titulo">Hola, Mundo soy Developer Name</h2>
+                <hr class="linea">
+            </div>
+
+            <div class="sobre-mi-informacion">
+                <figure class="sobremi-figure">
+                    <img src="./img/img-principal.svg" alt="">
+                </figure>
+                <p>Hola mundo soy Roberto Antonio Pituitario soy un desarrollador web sin mucha experiencia en el ámbito
+                    laboral, pero se que tengo lo que se necesita para entrar a una compañía como lo dijo mi mama el que
+                    no trabaja no come, me especializó en html, css y JavaScript a nivel básico con el manejo del DOM.
+                    Actualmente vivo en Okinawa JAPON, Aquí te dejo mis redes sociales</p>
+                <div class="redes-sociales">
+                    <a href="#">
+                        <i class='bx bxl-instagram-alt'></i>
+                    </a>
+                    <a href="#">
+                        <i class='bx bxl-github'></i>
+                    </a>
+                    <a href="#">
+                        <i class='bx bxl-linkedin-square'></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="proyectos" class="proyectos container">
+            <div class="contenedor-titulos">
+                <h2 class="titulo">Proyectos</h2>
+                <hr class="linea">
+            </div>
+            <div class="proyectos-flex">
+                <figure class="proyecto">
+                    <img src="./img/img-1.png" alt="proyecto 1">
+                    <figcaption class="proyecto-textos">
+                        <h3>Blog preview card</h3>
+                        <p>html, css</p>
+                        <a href="#">View live site</a>
+                    </figcaption>
+                </figure>
+
+                <figure class="proyecto">
+                    <img src="./img/img-2.png" alt="proyecto 2">
+                    <figcaption class="proyecto-textos">
+                        <h3>NFT preview card component</h3>
+                        <p>html, css</p>
+                        <a href="#">View live site</a>
+                    </figcaption>
+                </figure>
+
+                <figure class="proyecto">
+                    <img src="./img/img-3.png" alt="proyecto 3">
+                    <figcaption class="proyecto-textos">
+                        <h3>News homepage</h3>
+                        <p>html, css, javaScript</p>
+                        <a href="#">View live site</a>
+                    </figcaption>
+                </figure>
+
+                <figure class="proyecto">
+                    <img src="./img/img-4.png" alt="proyecto 4">
+                    <figcaption class="proyecto-textos">
+                        <h3>Sunnyside agency landing page</h3>
+                        <p>html, css, javaScript</p>
+                        <a href="#">View live site</a>
+                    </figcaption>
+                </figure>
+
+            </div>
+        </section>
+
+        <section id="habilidades" class="habilidades container">
+            <div class="contenedor-titulos">
+                <h2 class="titulo">Habilidades</h2>
+                <hr class="linea">
+            </div>
+            <div class="habilidades-flex">
+                <a href="#" class="habilidad">
+                    <i class='bx bxl-html5'></i>
+                </a>
+                <a href="#" class="habilidad">
+                    <i class='bx bxl-css3'></i>
+                </a>
+                <a href="#" class="habilidad">
+                    <i class='bx bxl-javascript' ></i>
+                </a>
+                <a href="#" class="habilidad">
+                    <i class='bx bxl-git'></i>
+                </a>
+                <a href="#" class="habilidad">
+                    <i class='bx bxl-github'></i>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- js -->
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
